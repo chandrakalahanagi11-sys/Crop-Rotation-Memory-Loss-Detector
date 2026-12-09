@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+# Testing cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Editor/system files
+.vscode/
+Thumbs.db
